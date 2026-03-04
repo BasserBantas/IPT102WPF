@@ -1,0 +1,10 @@
+D:\Bantas\BantasSolutionIPT102\Data\bin\Debug\Data.dacpac
+D:\Bantas\BantasSolutionIPT102\Data\bin\Debug\Data.dll
+D:\Bantas\BantasSolutionIPT102\Data\bin\Debug\Data.pdb
+D:\Bantas\BantasSolutionIPT102\Data\obj\Debug\Data.sqlproj.AssemblyReference.cache
+D:\Bantas\BantasSolutionIPT102\Data\obj\Debug\Model.xml
+D:\Bantas\BantasSolutionIPT102\Data\obj\Debug\refactor.xml
+D:\Bantas\BantasSolutionIPT102\Data\obj\Debug\postdeploy.sql
+D:\Bantas\BantasSolutionIPT102\Data\obj\Debug\predeploy.sql
+D:\Bantas\BantasSolutionIPT102\Data\obj\Debug\Data.dll
+D:\Bantas\BantasSolutionIPT102\Data\obj\Debug\Data.pdb

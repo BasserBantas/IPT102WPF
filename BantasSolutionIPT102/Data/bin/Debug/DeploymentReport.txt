@@ -1,0 +1,20 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[Clients] (Table)
+       [dbo].[sp_AddClient] (Procedure)
+       [dbo].[sp_DeleteClient] (Procedure)
+       [dbo].[sp_GetAllClients] (Procedure)
+       [dbo].[sp_SearchClients] (Procedure)
+       [dbo].[sp_UpdateClient] (Procedure)
+
+** Supporting actions
